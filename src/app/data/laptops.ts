@@ -22,7 +22,7 @@ export interface Laptop {
 }
 
 export const laptops: Laptop[] = [  {
-    id: 9,
+    id: 1,
     name: 'DELL Chromebook P22T',
     specs: 'Intel Celeron N2840',
     details: 'RAM 4 GB, SD 16 GB, Display 11,6"',
@@ -32,7 +32,17 @@ export const laptops: Laptop[] = [  {
     image: '/P22T.jpg',
     brand: 'dell',
   },
-  {    id: 10,
+  {    id: 2,
+    name: 'DELL Latitude 5310',
+    specs: 'Intel Core i5 Gen 10',
+    details: 'RAM 16 GB, SSD 256 GB, Display 13,3"',
+    price: 'Rp 5.500.000',
+    condition: ['Bekas', 'Sekolah', 'Kantoran', 'Desain Grafis', '3D Rendering', 'Video Editing'],
+    description: 'Laptop bisnis dengan performa handal dan desain premium.',
+    image: '/5310.jpg',
+    brand: 'dell',
+  },
+  {    id: 3,
     name: 'DELL Latitude 5480',
     specs: 'Intel Core i5 Gen 7',
     details: 'RAM 8 GB, SSD 256 GB, Display 14"',
@@ -41,8 +51,9 @@ export const laptops: Laptop[] = [  {
     description: 'Laptop bisnis dengan performa handal dan desain premium.',
     image: '/5480.jpg',
     brand: 'dell',
-  },  {
-    id: 1,
+  },  
+  {
+    id: 4,
     name: 'DELL Vostro 15',
     specs: 'Intel Core i5 Gen 7',
     details: 'RAM 8 GB, SSD 120 GB, Display 15,6"',
@@ -51,8 +62,20 @@ export const laptops: Laptop[] = [  {
     description: 'Laptop bisnis dengan performa handal dan baterai tahan lama.',
     image: '/Vostro.jpg',
     brand: 'dell',
-  },  {
-    id: 8,
+  },
+  {
+    id: 5,
+    name: 'HP Chromebook 11 G4',
+    specs: 'Intel Celeron N2840',
+    details: 'RAM 4 GB, SD 16 GB, Display 11,6"',
+    price: 'Rp 1.350.000',
+    condition: ['Bekas', 'Sekolah', 'Kantoran', 'Desain Grafis'],
+    description: 'Laptop Chromebook dengan performa baik untuk tugas sehari-hari.',
+    image: '/HP Chromebook.jpg',
+    brand: 'hp',
+  },
+  {
+    id: 6,
     name: 'HP EliteBook 640 G2',
     specs: 'Intel Core i5 Gen 6',
     details: 'RAM 8 GB, SSD 256 GB, Display 14"',
@@ -62,7 +85,7 @@ export const laptops: Laptop[] = [  {
     image: '/640 G2.jpg',
     brand: 'hp',
   },
-  {    id: 2,
+  {    id: 7,
     name: 'HP EliteBook 840 G3',
     specs: 'Intel Core i5 Gen 6',
     details: 'RAM 8 GB, SSD 256 GB, Display 14"',
@@ -73,8 +96,9 @@ export const laptops: Laptop[] = [  {
     description: 'Laptop bisnis premium dengan performa stabil dan desain portabel.',
     image: '/HP.jpg',
     brand: 'hp',
-  },  {
-    id: 7,
+  },  
+  {
+    id: 8,
     name: 'Lenovo ThinkPad L480',
     specs: 'Intel Core i5 Gen 8',
     details: 'RAM 8 GB, SSD 256 GB, Display 14"',
@@ -94,8 +118,9 @@ export const laptops: Laptop[] = [  {
         discountPercentage: 9
       }
     ]
-  },  {
-    id: 11,
+  },  
+  {
+    id: 9,
     name: 'Lenovo ThinkPad L560',
     specs: 'Intel Core i5 Gen 6',
     details: 'RAM 8 GB, SSD 256 GB, Display 15,6"',
@@ -104,8 +129,9 @@ export const laptops: Laptop[] = [  {
     description: 'Laptop bisnis premium dengan desain kokoh dan performa tinggi.',
     image: '/L560.jpg',
     brand: 'lenovo',
-  },  {
-    id: 3,
+  },  
+  {
+    id: 10,
     name: 'Lenovo ThinkPad T460',
     specs: 'Intel Core i5 Gen 6',
     details: 'RAM 8 GB, SSD 256 GB, Display 14"',
@@ -116,8 +142,48 @@ export const laptops: Laptop[] = [  {
     description: 'Laptop bisnis premium yang tangguh dengan performa stabil.',
     image: '/T460.jpg',
     brand: 'lenovo',
-  },  {
-    id: 4,
+  },
+  {
+    id: 11,
+    name: 'Lenovo ThinkPad T480s',
+    specs: 'Intel Core i5 Gen 8',
+    details: 'RAM 8 GB, SSD 256 GB, Display 14"',
+    price: 'Rp 4.000.000',
+    originalPrice: 'Rp 4.500.000',
+    discountPercentage: 11,
+    condition: ['Bekas', 'Sekolah', 'Kantoran', 'Desain Grafis', 'Gaming Ringan'],
+    description: 'Laptop bisnis premium yang tangguh dengan performa stabil.',
+    image: '/T480s.jpg',
+    brand: 'lenovo',
+  },
+  {
+    id: 12,
+    name: 'Lenovo ThinkPad X1 Carbon 8th',
+    specs: 'Intel Core i7 Gen 10',
+    details: 'RAM 16 GB, SSD 256 GB, Display 13,3"',
+    price: 'Rp 6.500.000',
+    originalPrice: 'Rp 7.000.000',
+    discountPercentage: 7,
+    condition: ['Bekas', 'Sekolah', 'Kantoran', 'Desain Grafis', 'Gaming Ringan'],
+    description: 'Laptop bisnis premium dengan desain ultra-ringan dan performa tinggi.',
+    image: '/X1 Carbon.jpg',
+    brand: 'lenovo',
+  },
+  {
+    id: 13,
+    name: 'Lenovo ThinkPad X270',
+    specs: 'Intel Core i7 Gen 7',
+    details: 'RAM 8 GB, SSD 256 GB, Display 12,5"',
+    price: 'Rp 3.500.000',
+    originalPrice: 'Rp 3.800.000',
+    discountPercentage: 10,
+    condition: ['Bekas', 'Sekolah', 'Kantoran', 'Desain Grafis', 'Gaming Ringan'],
+    description: 'Laptop bisnis premium dengan desain ultra-ringan dan performa tinggi.',
+    image: '/X270.jpg',
+    brand: 'lenovo',
+  },
+  {
+    id: 14,
     name: 'Toshiba Dynabook B55',
     specs: 'Intel Core i5 Gen 6',
     details: 'RAM 8 GB, SSD 120 GB, Display 15,6"',
@@ -128,8 +194,9 @@ export const laptops: Laptop[] = [  {
     description: 'Laptop bisnis dengan harga terjangkau dan performa stabil.',
     image: '/B55.jpg',
     brand: 'toshiba',
-  },  {
-    id: 5,
+  },  
+  {
+    id: 15,
     name: 'Toshiba Dynabook B65',
     specs: 'Intel Core i5 Gen 7',
     details: 'RAM 8 GB, SSD 120 GB, Display 15,6"',
@@ -141,7 +208,8 @@ export const laptops: Laptop[] = [  {
     image: '/B65.jpg',
     brand: 'toshiba',
   },
-  {    id: 6,
+  {    
+    id: 16,
     name: 'Toshiba Dynabook G83',
     specs: 'Intel Core i5 Gen 8',
     details: 'RAM 8 GB, SSD 256 GB, Display 13,3"',

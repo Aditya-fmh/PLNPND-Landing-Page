@@ -4,11 +4,11 @@ import { laptops } from '../data/laptops';
 
 // Get featured laptops from the shared data
 const featuredLaptops = laptops
-  .filter(laptop => laptop.id === 9 || laptop.id === 7)
+  .filter(laptop => laptop.id === 1 || laptop.id === 12)
   .map(laptop => ({
     ...laptop,
     // Override condition for featured display with custom tags
-    condition: laptop.id === 9 ? ['Harga Termurah', 'Popular'] : ['Best Deal', 'Terlaris']
+    condition: laptop.id === 1 ? ['Harga Termurah', 'Popular'] : ['Best Deal', 'Terlaris']
   }));
 
 export default function FeaturedLaptops() {
